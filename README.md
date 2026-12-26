@@ -79,8 +79,8 @@ Results are analysed using learning curves and comparisons across seeds and conf
 Clone the repository:
 
 ```bash
-git clone https://github.com/anaaaraujoo/qwop-reinforcement-learning.git
-cd qwop-reinforcement-learning
+git clone https://github.com/PedroNJorge/qwop-ai.git
+cd qwop-ai
 ```
 
 Create and activate a virtual environment:
